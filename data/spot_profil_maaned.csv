@@ -1,14 +1,14 @@
 maaned,omraade,profil,navn,oere_kwh,vaegt,profilfaktor,dage
-2025-11,DK1,flad,Døgndrift / flad,71.16,672.00,1.0000,28
-2025-11,DK1,kontor,Kontor,78.85,346.00,1.1080,28
-2025-11,DK1,butik,Butik,77.64,422.80,1.0910,28
-2025-11,DK1,industri1,"Industri, 1 skift",75.10,262.40,1.0554,28
-2025-11,DK1,industri2,"Industri, 2 skift",78.63,425.60,1.1049,28
-2025-11,DK2,flad,Døgndrift / flad,71.66,672.00,1.0000,28
-2025-11,DK2,kontor,Kontor,81.19,346.00,1.1329,28
-2025-11,DK2,butik,Butik,79.58,422.80,1.1105,28
-2025-11,DK2,industri1,"Industri, 1 skift",76.86,262.40,1.0726,28
-2025-11,DK2,industri2,"Industri, 2 skift",80.75,425.60,1.1268,28
+2025-11,DK1,flad,Døgndrift / flad,71.87,648.00,1.0000,27
+2025-11,DK1,kontor,Kontor,79.95,331.10,1.1125,27
+2025-11,DK1,butik,Butik,78.56,407.20,1.0931,27
+2025-11,DK1,industri1,"Industri, 1 skift",75.99,251.20,1.0573,27
+2025-11,DK1,industri2,"Industri, 2 skift",79.75,407.20,1.1097,27
+2025-11,DK2,flad,Døgndrift / flad,72.22,648.00,1.0000,27
+2025-11,DK2,kontor,Kontor,82.14,331.10,1.1375,27
+2025-11,DK2,butik,Butik,80.40,407.20,1.1133,27
+2025-11,DK2,industri1,"Industri, 1 skift",77.57,251.20,1.0741,27
+2025-11,DK2,industri2,"Industri, 2 skift",81.75,407.20,1.1319,27
 2025-12,DK1,flad,Døgndrift / flad,61.58,744.00,1.0000,31
 2025-12,DK1,kontor,Kontor,65.87,390.70,1.0697,31
 2025-12,DK1,butik,Butik,66.29,469.60,1.0766,31
@@ -129,13 +129,13 @@ maaned,omraade,profil,navn,oere_kwh,vaegt,profilfaktor,dage
 2026-11,DK2,butik,Butik,194.01,450.50,1.0656,30
 2026-11,DK2,industri1,"Industri, 1 skift",194.37,278.40,1.0676,30
 2026-11,DK2,industri2,"Industri, 2 skift",200.24,451.20,1.0998,30
-2026-12,DK1,flad,Døgndrift / flad,238.07,192.00,1.0000,8
-2026-12,DK1,kontor,Kontor,274.87,101.40,1.1546,8
-2026-12,DK1,butik,Butik,269.96,121.30,1.1340,8
-2026-12,DK1,industri1,"Industri, 1 skift",262.86,76.80,1.1042,8
-2026-12,DK1,industri2,"Industri, 2 skift",270.23,124.80,1.1351,8
-2026-12,DK2,flad,Døgndrift / flad,236.73,192.00,1.0000,8
-2026-12,DK2,kontor,Kontor,275.69,101.40,1.1646,8
-2026-12,DK2,butik,Butik,269.61,121.30,1.1389,8
-2026-12,DK2,industri1,"Industri, 1 skift",265.50,76.80,1.1215,8
-2026-12,DK2,industri2,"Industri, 2 skift",270.78,124.80,1.1438,8
+2026-12,DK1,flad,Døgndrift / flad,227.66,216.00,1.0000,9
+2026-12,DK1,kontor,Kontor,258.86,116.30,1.1371,9
+2026-12,DK1,butik,Butik,256.33,136.90,1.1259,9
+2026-12,DK1,industri1,"Industri, 1 skift",248.45,88.00,1.0913,9
+2026-12,DK1,industri2,"Industri, 2 skift",254.66,143.20,1.1186,9
+2026-12,DK2,flad,Døgndrift / flad,228.26,216.00,1.0000,9
+2026-12,DK2,kontor,Kontor,262.25,116.30,1.1489,9
+2026-12,DK2,butik,Butik,258.41,136.90,1.1321,9
+2026-12,DK2,industri1,"Industri, 1 skift",253.26,88.00,1.1095,9
+2026-12,DK2,industri2,"Industri, 2 skift",257.78,143.20,1.1293,9
