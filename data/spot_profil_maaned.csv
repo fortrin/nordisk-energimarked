@@ -1,14 +1,14 @@
 maaned,omraade,profil,navn,oere_kwh,vaegt,profilfaktor,dage
-2025-11,DK1,flad,Døgndrift / flad,78.84,144.00,1.0000,6
-2025-11,DK1,kontor,Kontor,98.64,71.60,1.2512,6
-2025-11,DK1,butik,Butik,91.45,90.10,1.1600,6
-2025-11,DK1,industri1,"Industri, 1 skift",93.63,54.40,1.1877,6
-2025-11,DK1,industri2,"Industri, 2 skift",95.74,88.00,1.2144,6
-2025-11,DK2,flad,Døgndrift / flad,77.03,144.00,1.0000,6
-2025-11,DK2,kontor,Kontor,99.93,71.60,1.2973,6
-2025-11,DK2,butik,Butik,92.36,90.10,1.1990,6
-2025-11,DK2,industri1,"Industri, 1 skift",94.77,54.40,1.2303,6
-2025-11,DK2,industri2,"Industri, 2 skift",96.37,88.00,1.2511,6
+2025-11,DK1,flad,Døgndrift / flad,63.56,120.00,1.0000,5
+2025-11,DK1,kontor,Kontor,74.81,56.70,1.1769,5
+2025-11,DK1,butik,Butik,70.59,74.50,1.1105,5
+2025-11,DK1,industri1,"Industri, 1 skift",71.93,43.20,1.1316,5
+2025-11,DK1,industri2,"Industri, 2 skift",73.27,69.60,1.1526,5
+2025-11,DK2,flad,Døgndrift / flad,58.97,120.00,1.0000,5
+2025-11,DK2,kontor,Kontor,71.70,56.70,1.2159,5
+2025-11,DK2,butik,Butik,68.27,74.50,1.1578,5
+2025-11,DK2,industri1,"Industri, 1 skift",68.32,43.20,1.1587,5
+2025-11,DK2,industri2,"Industri, 2 skift",69.98,69.60,1.1868,5
 2025-12,DK1,flad,Døgndrift / flad,61.58,744.00,1.0000,31
 2025-12,DK1,kontor,Kontor,65.87,390.70,1.0697,31
 2025-12,DK1,butik,Butik,66.29,469.60,1.0766,31
@@ -139,3 +139,13 @@ maaned,omraade,profil,navn,oere_kwh,vaegt,profilfaktor,dage
 2026-12,DK2,butik,Butik,152.86,469.60,1.1000,31
 2026-12,DK2,industri1,"Industri, 1 skift",149.80,296.00,1.0780,31
 2026-12,DK2,industri2,"Industri, 2 skift",154.03,480.80,1.1084,31
+2027-01,DK1,flad,Døgndrift / flad,71.96,24.00,1.0000,1
+2027-01,DK1,kontor,Kontor,71.46,14.90,0.9931,1
+2027-01,DK1,butik,Butik,72.23,15.60,1.0038,1
+2027-01,DK1,industri1,"Industri, 1 skift",67.38,11.20,0.9363,1
+2027-01,DK1,industri2,"Industri, 2 skift",71.50,18.40,0.9936,1
+2027-01,DK2,flad,Døgndrift / flad,55.45,24.00,1.0000,1
+2027-01,DK2,kontor,Kontor,57.63,14.90,1.0393,1
+2027-01,DK2,butik,Butik,60.21,15.60,1.0858,1
+2027-01,DK2,industri1,"Industri, 1 skift",49.81,11.20,0.8983,1
+2027-01,DK2,industri2,"Industri, 2 skift",59.02,18.40,1.0643,1
